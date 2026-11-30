@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#080d18"/>
+      <stop offset="100%" stop-color="#101d2b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#4ade80"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="22" fill="url(#bg)"/>
+  <g fill="none" stroke="#26384b" stroke-width="1.5" opacity=".8">
+    <path d="M780 0V320M860 0V320M940 0V320M1020 0V320M1100 0V320"/>
+    <path d="M740 60H1200M740 120H1200M740 180H1200M740 240H1200"/>
+    <path d="M820 0L740 80M900 0L740 160M980 0L740 240M1060 0L800 320M1140 0L880 320M1200 40L920 320"/>
+  </g>
+  <rect x="70" y="72" width="6" height="176" rx="3" fill="url(#accent)"/>
+  <text x="105" y="125" fill="#e5eef8" font-family="Arial, Helvetica, sans-serif" font-size="23" letter-spacing="4">COMPUTER SCIENCE STUDENT</text>
+  <text x="100" y="190" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700">ATHARV TYAGI</text>
+  <text x="105" y="232" fill="#a7bacd" font-family="Arial, Helvetica, sans-serif" font-size="23">Building, debugging, learning — repeat.</text>
+  <text x="105" y="277" fill="url(#accent)" font-family="monospace" font-size="17">JAVA  /  WEB DEVELOPMENT  /  DSA</text>
+  <g transform="translate(1030 88)" fill="none" stroke="url(#accent)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-34 0L-68 35L-34 70"/>
+    <path d="M34 0L68 35L34 70"/>
+    <path d="M15 -10L-15 80"/>
+  </g>
+</svg>
