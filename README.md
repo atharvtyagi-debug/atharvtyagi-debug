@@ -1,3 +1,5 @@
+![Atharv Tyagi profile banner](profile-banner.svg)
+
 # Atharv Tyagi
 
 ### Computer Science Student at Bosscoder School of Technology
