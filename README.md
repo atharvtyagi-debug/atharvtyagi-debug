@@ -1,62 +1,101 @@
-![Atharv Tyagi profile banner](profile-banner.svg)
+![Atharv Tyagi developer console](dev-console.svg)
 
-# Atharv Tyagi
+<h1 align="center">Atharv Tyagi</h1>
+<p align="center">
+  <b>Computer Science Student · Bosscoder School of Technology</b><br>
+  Learning to turn fundamentals into things that actually work.
+</p>
 
-### Computer Science Student at Bosscoder School of Technology
-
-**Aspiring Software Developer | Learning by building, debugging, and occasionally questioning my life choices.**
-
-I'm building a strong foundation in programming, problem-solving, and web development. I believe the best way to learn is to turn concepts into working projects — and then figure out why they stopped working.
-
----
-
-## What I'm Learning
-
-- **Programming:** Java and programming fundamentals
-- **Problem Solving:** Data Structures and Algorithms
-- **Web Development:** HTML, CSS, and JavaScript
-- **Developer Tools:** Git, GitHub, and the terminal
-- **CS Foundations:** Mathematics, probability, statistics, and AI fundamentals
-
-As I progress through my Bosscoder curriculum, I'm looking forward to exploring technologies such as React, TypeScript, Next.js, and Firebase.
-
-## Technologies
-
-![Java](https://img.shields.io/badge/Java-learning-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-learning-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-learning-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-learning-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-version_control-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-projects-181717?style=for-the-badge&logo=github&logoColor=white)
-
-## Projects
-
-### [Sign Language to Text and Voice](https://github.com/atharvtyagi-debug/Sign-Language-to-Text---Voice)
-An ambitious project exploring how sign language can be converted into text and voice.
-
-### [My Portfolio](https://github.com/atharvtyagi-debug/My-Portfolio)
-My personal space to showcase my web development work and track my progress.
-
-### [Student ID Card Generator](https://github.com/atharvtyagi-debug/student-id-card-generator)
-A student-focused project for generating ID cards.
-
-### [Web Development Lab](https://github.com/atharvtyagi-debug/Web-Dev-Lab-P1-P13)
-A collection of practice work covering HTML, CSS, layouts, and Git/GitHub workflows.
-
-### [Bank Account Management](https://github.com/atharvtyagi-debug/BankAccountManagement)
-A beginner Java project for practising classes and basic object-oriented programming.
-
-## GitHub Activity
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=atharvtyagi-debug&show_icons=true&hide_border=true&theme=transparent)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=atharvtyagi-debug&layout=compact&hide_border=true&theme=transparent)
-
-## My Approach
-
-Learn the concept. Build something with it. Break it. Debug it. Repeat.
-
-I'm focused on understanding the fundamentals rather than listing technologies I can't explain yet. The goal is steady progress, practical projects, and code that makes a little more sense with every commit.
+<p align="center">
+  <a href="https://github.com/atharvtyagi-debug?tab=repositories">Browse my repositories</a> ·
+  <a href="https://github.com/atharvtyagi-debug/Web-Dev-Lab-P1-P13">Web development lab</a> ·
+  <a href="https://github.com/atharvtyagi-debug/My-Portfolio">Portfolio project</a>
+</p>
 
 ---
 
-*Thanks for visiting. Feedback is welcome; mysterious bugs are already part of the team.*
+## The current build
+
+I’m working through the fundamentals instead of collecting tech names for a README. My focus is programming logic, problem-solving, and building small projects that make each new concept stick.
+
+| Track | What I'm working on |
+|:--|:--|
+| **Programming** | Java syntax, methods, classes, and object-oriented basics |
+| **Problem solving** | Logic building, patterns, arrays, strings, and DSA foundations |
+| **Web** | Semantic HTML, CSS layouts, responsive design, and beginner JavaScript |
+| **Workflow** | Git, branches, commits, GitHub, and writing useful project documentation |
+| **CS foundations** | Mathematics, probability, statistics, and AI fundamentals |
+
+## Selected projects
+
+<details open>
+<summary><b>01 — Web development lab</b></summary>
+
+A structured collection of practice tasks covering terminal basics, Git workflows, semantic HTML, CSS design, Flexbox, and Grid.
+
+[Open Web-Dev-Lab-P1-P13](https://github.com/atharvtyagi-debug/Web-Dev-Lab-P1-P13)
+</details>
+
+<details>
+<summary><b>02 — Bank account management</b></summary>
+
+A beginner Java project for practising classes, constructors, object state, and basic object-oriented programming.
+
+[Open BankAccountManagement](https://github.com/atharvtyagi-debug/BankAccountManagement)
+</details>
+
+<details>
+<summary><b>03 — Personal portfolio</b></summary>
+
+My place to practise building a clean web presence with HTML and CSS, then improve it as my skills grow.
+
+[Open My-Portfolio](https://github.com/atharvtyagi-debug/My-Portfolio)
+</details>
+
+<details>
+<summary><b>04 — Student ID card generator</b></summary>
+
+A student-focused project exploring how profile information can be presented in a clear ID-card layout.
+
+[Open student-id-card-generator](https://github.com/atharvtyagi-debug/student-id-card-generator)
+</details>
+
+<details>
+<summary><b>05 — Sign language to text and voice</b></summary>
+
+An ambitious project idea focused on making communication more accessible through sign-language recognition and output.
+
+[Open Sign-Language-to-Text---Voice](https://github.com/atharvtyagi-debug/Sign-Language-to-Text---Voice)
+</details>
+
+## Tools in my current toolkit
+
+<p>
+  <img alt="Java" src="https://img.shields.io/badge/Java-learning-ED8B00?style=flat-square&logo=openjdk&logoColor=white">
+  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-learning-E34F26?style=flat-square&logo=html5&logoColor=white">
+  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-learning-1572B6?style=flat-square&logo=css3&logoColor=white">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-basics-F7DF1E?style=flat-square&logo=javascript&logoColor=111">
+  <img alt="Git" src="https://img.shields.io/badge/Git-workflow-F05032?style=flat-square&logo=git&logoColor=white">
+  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-projects-181717?style=flat-square&logo=github&logoColor=white">
+</p>
+
+## GitHub snapshot
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=atharvtyagi-debug&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub statistics">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=atharvtyagi-debug&layout=compact&hide_border=true&theme=transparent" alt="Most used languages">
+</p>
+
+## What comes next
+
+- [ ] Get more fluent with Java and object-oriented programming
+- [ ] Practise DSA consistently, starting with the basics
+- [ ] Make web projects responsive and easier to use
+- [ ] Build projects with clearer documentation and meaningful commits
+- [ ] Explore React and TypeScript when the foundations are ready
+
+---
+
+> **My development loop:** understand → build → break → debug → document → repeat.
+
+I’m early in the journey, so this profile is a work in progress by design. If a project catches your eye, suggestions and constructive feedback are welcome.
