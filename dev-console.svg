@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
+  <title id="title">Atharv Tyagi developer console</title>
+  <desc id="desc">A custom dark terminal dashboard showing current learning focus, project workflow, and developer principles.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#090e17"/><stop offset="1" stop-color="#142337"/></linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#45d6a0"/><stop offset="1" stop-color="#55b9ff"/></linearGradient>
+    <filter id="shadow"><feGaussianBlur stdDeviation="14"/></filter>
+  </defs>
+  <rect width="1200" height="430" rx="24" fill="url(#bg)"/>
+  <circle cx="1020" cy="60" r="120" fill="#245b75" opacity=".18" filter="url(#shadow)"/>
+  <path d="M0 352H1200" stroke="#27394c"/>
+  <rect x="32" y="28" width="1136" height="374" rx="16" fill="#0b111c" stroke="#2a3b50"/>
+  <path d="M32 78H1168" stroke="#2a3b50"/>
+  <circle cx="58" cy="53" r="6" fill="#ff6b6b"/><circle cx="80" cy="53" r="6" fill="#ffd166"/><circle cx="102" cy="53" r="6" fill="#45d6a0"/>
+  <text x="600" y="58" text-anchor="middle" fill="#8195aa" font-family="monospace" font-size="15">atharv@dev-machine — ~/learning-log</text>
+  <text x="66" y="119" fill="#45d6a0" font-family="monospace" font-size="17">$ whoami</text>
+  <text x="66" y="158" fill="#f0f5fb" font-family="Arial, Helvetica, sans-serif" font-size="35" font-weight="700">Atharv Tyagi</text>
+  <text x="66" y="187" fill="#9fb2c8" font-family="Arial, Helvetica, sans-serif" font-size="19">CS student · Bosscoder School of Technology</text>
+  <text x="66" y="232" fill="#45d6a0" font-family="monospace" font-size="17">$ current_focus --show</text>
+  <rect x="66" y="250" width="320" height="91" rx="10" fill="#101c2b" stroke="#24394d"/>
+  <text x="84" y="276" fill="#55b9ff" font-family="monospace" font-size="14">01 / PROGRAMMING</text>
+  <text x="84" y="302" fill="#e9f1f9" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700">Java + problem solving</text>
+  <text x="84" y="325" fill="#8ea5bb" font-family="Arial, Helvetica, sans-serif" font-size="14">Learning the fundamentals properly</text>
+  <rect x="404" y="250" width="320" height="91" rx="10" fill="#101c2b" stroke="#24394d"/>
+  <text x="422" y="276" fill="#55b9ff" font-family="monospace" font-size="14">02 / BUILDING</text>
+  <text x="422" y="302" fill="#e9f1f9" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700">HTML + CSS + basic JS</text>
+  <text x="422" y="325" fill="#8ea5bb" font-family="Arial, Helvetica, sans-serif" font-size="14">Turning lessons into small projects</text>
+  <rect x="742" y="104" width="396" height="237" rx="12" fill="#0f1a28" stroke="#29445a"/>
+  <text x="766" y="137" fill="#45d6a0" font-family="monospace" font-size="16">~/workflow.sh</text>
+  <text x="766" y="174" fill="#a7bad0" font-family="monospace" font-size="16"><tspan fill="#55b9ff">01</tspan>  learn the concept</text>
+  <text x="766" y="207" fill="#a7bad0" font-family="monospace" font-size="16"><tspan fill="#55b9ff">02</tspan>  build a small version</text>
+  <text x="766" y="240" fill="#a7bad0" font-family="monospace" font-size="16"><tspan fill="#55b9ff">03</tspan>  debug the weird part</text>
+  <text x="766" y="273" fill="#a7bad0" font-family="monospace" font-size="16"><tspan fill="#55b9ff">04</tspan>  commit what I learned</text>
+  <path d="M766 296H1097" stroke="url(#line)" stroke-width="3" stroke-linecap="round"/>
+  <text x="766" y="322" fill="#45d6a0" font-family="monospace" font-size="14">STATUS: IN PROGRESS_</text>
+  <text x="66" y="378" fill="#8195aa" font-family="monospace" font-size="14">LESS HYPE. MORE REPS. BETTER CODE.</text>
+  <text x="1138" y="378" text-anchor="end" fill="#8195aa" font-family="monospace" font-size="14">BUILD #001</text>
+</svg>
