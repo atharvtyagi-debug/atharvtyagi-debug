@@ -1,101 +1,110 @@
-![Atharv Tyagi developer console](dev-console.svg)
+<div align="center">
 
-<h1 align="center">Atharv Tyagi</h1>
-<p align="center">
-  <b>Computer Science Student · Bosscoder School of Technology</b><br>
-  Learning to turn fundamentals into things that actually work.
-</p>
+<img src="dev-console.svg" width="100%" alt="Atharv Tyagi developer console banner" />
 
-<p align="center">
-  <a href="https://github.com/atharvtyagi-debug?tab=repositories">Browse my repositories</a> ·
-  <a href="https://github.com/atharvtyagi-debug/Web-Dev-Lab-P1-P13">Web development lab</a> ·
-  <a href="https://github.com/atharvtyagi-debug/My-Portfolio">Portfolio project</a>
-</p>
+<h1>Atharv Tyagi</h1>
+
+<strong>Computer Science Student · Bosscoder School of Technology</strong>
+
+Building fundamentals, shipping projects, and learning from the bugs in between.
+
+<a href="https://github.com/atharvtyagi-debug?tab=repositories">Repositories</a> ·
+<a href="https://github.com/atharvtyagi-debug/My-Portfolio">Portfolio</a> ·
+<a href="https://github.com/atharvtyagi-debug/Web-Dev-Lab-P1-P13">Web Development Lab</a>
+
+</div>
 
 ---
 
-## The current build
+## About
 
-I’m working through the fundamentals instead of collecting tech names for a README. My focus is programming logic, problem-solving, and building small projects that make each new concept stick.
+I'm a computer science student focused on learning by building. Right now, I'm strengthening my Java and problem-solving fundamentals while developing practical projects with HTML, CSS, and JavaScript.
 
-| Track | What I'm working on |
-|:--|:--|
-| **Programming** | Java syntax, methods, classes, and object-oriented basics |
-| **Problem solving** | Logic building, patterns, arrays, strings, and DSA foundations |
-| **Web** | Semantic HTML, CSS layouts, responsive design, and beginner JavaScript |
-| **Workflow** | Git, branches, commits, GitHub, and writing useful project documentation |
-| **CS foundations** | Mathematics, probability, statistics, and AI fundamentals |
+- Learning Java, object-oriented programming, and data structures.
+- Practising semantic HTML, responsive CSS, and beginner JavaScript.
+- Building confidence with Git, GitHub, debugging, and project documentation.
+- Exploring AI through coursework and a sign-language recognition project.
+
+> Current strategy: learn the concept, build something small, debug it, then make it better.
+
+## Tech stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,python,html,css,js,git,github,vscode&theme=dark" alt="Java, Python, HTML, CSS, JavaScript, Git, GitHub and VS Code" />
+
+<br/>
+
+<sub>Currently learning and practising these tools; proficiency varies by technology.</sub>
+
+</div>
 
 ## Selected projects
 
-<details open>
-<summary><b>01 — Web development lab</b></summary>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/atharvtyagi-debug/Sign-Language-to-Text---Voice">Sign Language to Text and Voice</a></h3>
+      A team project exploring webcam-based sign recognition and accessible text/voice output.
+      <br/><br/>
+      <sub>Focus: computer vision, hand tracking, accessibility</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/atharvtyagi-debug/student-id-card-generator">Student ID Card Generator</a></h3>
+      A browser-based project for creating a student ID card with a form-driven preview and export features.
+      <br/><br/>
+      <sub>Focus: HTML, CSS, JavaScript, interface design</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/atharvtyagi-debug/My-Portfolio">Personal Portfolio</a></h3>
+      My evolving developer site, built as a place to practise layout, responsive design, and front-end fundamentals.
+      <br/><br/>
+      <sub>Focus: responsive UI, CSS, JavaScript</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/atharvtyagi-debug/BankAccountManagement">Bank Account Management</a></h3>
+      A beginner Java project modelling basic account operations and object-oriented concepts.
+      <br/><br/>
+      <sub>Focus: classes, methods, encapsulation</sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/atharvtyagi-debug/Web-Dev-Lab-P1-P13">Web Development Lab — P1 to P13</a></h3>
+      A structured set of exercises covering terminal navigation, Git workflows, semantic HTML, CSS, Flexbox, and Grid.
+    </td>
+  </tr>
+</table>
 
-A structured collection of practice tasks covering terminal basics, Git workflows, semantic HTML, CSS design, Flexbox, and Grid.
+## GitHub activity
 
-[Open Web-Dev-Lab-P1-P13](https://github.com/atharvtyagi-debug/Web-Dev-Lab-P1-P13)
-</details>
+<div align="center">
 
-<details>
-<summary><b>02 — Bank account management</b></summary>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=atharvtyagi-debug&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub statistics" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=atharvtyagi-debug&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
 
-A beginner Java project for practising classes, constructors, object state, and basic object-oriented programming.
+<br/><br/>
 
-[Open BankAccountManagement](https://github.com/atharvtyagi-debug/BankAccountManagement)
-</details>
+<img width="95%" src="https://ghchart.rshah.org/40916c/atharvtyagi-debug" alt="GitHub contribution calendar" />
 
-<details>
-<summary><b>03 — Personal portfolio</b></summary>
+</div>
 
-My place to practise building a clean web presence with HTML and CSS, then improve it as my skills grow.
+## Current learning roadmap
 
-[Open My-Portfolio](https://github.com/atharvtyagi-debug/My-Portfolio)
-</details>
-
-<details>
-<summary><b>04 — Student ID card generator</b></summary>
-
-A student-focused project exploring how profile information can be presented in a clear ID-card layout.
-
-[Open student-id-card-generator](https://github.com/atharvtyagi-debug/student-id-card-generator)
-</details>
-
-<details>
-<summary><b>05 — Sign language to text and voice</b></summary>
-
-An ambitious project idea focused on making communication more accessible through sign-language recognition and output.
-
-[Open Sign-Language-to-Text---Voice](https://github.com/atharvtyagi-debug/Sign-Language-to-Text---Voice)
-</details>
-
-## Tools in my current toolkit
-
-<p>
-  <img alt="Java" src="https://img.shields.io/badge/Java-learning-ED8B00?style=flat-square&logo=openjdk&logoColor=white">
-  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-learning-E34F26?style=flat-square&logo=html5&logoColor=white">
-  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-learning-1572B6?style=flat-square&logo=css3&logoColor=white">
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-basics-F7DF1E?style=flat-square&logo=javascript&logoColor=111">
-  <img alt="Git" src="https://img.shields.io/badge/Git-workflow-F05032?style=flat-square&logo=git&logoColor=white">
-  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-projects-181717?style=flat-square&logo=github&logoColor=white">
-</p>
-
-## GitHub snapshot
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=atharvtyagi-debug&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub statistics">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=atharvtyagi-debug&layout=compact&hide_border=true&theme=transparent" alt="Most used languages">
-</p>
-
-## What comes next
-
-- [ ] Get more fluent with Java and object-oriented programming
-- [ ] Practise DSA consistently, starting with the basics
-- [ ] Make web projects responsive and easier to use
-- [ ] Build projects with clearer documentation and meaningful commits
-- [ ] Explore React and TypeScript when the foundations are ready
+- [ ] Strengthen Java syntax, methods, classes, and object-oriented programming.
+- [ ] Practise arrays, strings, recursion, and core data structures.
+- [ ] Make front-end projects more accessible and responsive.
+- [ ] Improve project READMEs with setup steps, screenshots, and clear feature lists.
+- [ ] Keep exploring AI and computer vision through small, testable experiments.
 
 ---
 
-> **My development loop:** understand → build → break → debug → document → repeat.
+<div align="center">
 
-I’m early in the journey, so this profile is a work in progress by design. If a project catches your eye, suggestions and constructive feedback are welcome.
+**Build. Debug. Document. Repeat.**
+
+<sub>Early in the journey, serious about improving. Suggestions and constructive feedback are welcome.</sub>
+
+</div>
