@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="dev-console.svg" width="100%" alt="Atharv Tyagi developer console banner" />
+<img src="terminal-workspace.svg" width="100%" alt="Atharv Tyagi laptop terminal banner" />
 
 <h1>Atharv Tyagi</h1>
 
